@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: image-search-mcp
+  profiles:
+    active: sse
+
+server:
+  port: 8127
+
+logging:
+  level:
+    root: OFF
+
